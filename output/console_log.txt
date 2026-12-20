@@ -1,0 +1,271 @@
+
+=== District table, yearly averages 2022-25 (sorted by net arrivals from Munich per 1,000) ===
+                District From Munich To Munich  Net Net /1000 Net /1000 20-21
+        Fürstenfeldbruck        4706      2986 1720       7.9             6.6
+     München (Landkreis)        9789      7571 2218       6.3             5.7
+               Starnberg        2477      1689  788       5.6             5.9
+    Pfaffenhofen a.d.Ilm        1217       496  721       5.5             5.6
+          Mühldorf a.Inn        1093       470  623       5.1             4.8
+               Ebersberg        2300      1583  718       5.0             6.8
+  Garmisch-Partenkirchen         843       420  424       4.7             3.2
+                  Dachau        2250      1665  585       3.8             4.2
+       Landsberg am Lech         949       564  385       3.1             3.2
+      Ingolstadt (Stadt)        1022       598  424       3.0             3.5
+ Bad Tölz-Wolfratshausen        1000       749  252       1.9             2.9
+       Weilheim-Schongau         794       527  266       1.9             1.9
+                  Erding        1051       787  264       1.9             2.9
+                Miesbach         774       624  150       1.6             4.6
+               Rosenheim        1239       877  362       1.4             2.0
+       Rosenheim (Stadt)         379       293   86       1.3             0.4
+                Freising        2030      1797  233       1.3             2.2
+               Altötting         318       248   70       0.6             0.6
+    Berchtesgadener Land         263       213   50       0.5             0.7
+              Traunstein         503       421   82       0.5             1.2
+  Neuburg-Schrobenhausen         216       174   42       0.4             0.6
+               Eichstätt         196       258  -63      -0.5            -0.4
+         München (Stadt)          NA        NA   NA        NA              NA
+ Permits /1000 Permits chg % Commuters /1000
+           2.9           -20             173
+           4.6           -16             203
+           4.2           -18             123
+           6.3           -30              66
+           4.8           -28              40
+           3.7           -16             163
+           2.9             8              29
+           4.5           -18             186
+           5.2           -32              60
+           4.7           -48              25
+           4.2           -49              66
+           6.3             6              40
+           6.5           -16              98
+           4.4           -26              75
+           5.9           -22              40
+           4.4            60              50
+           4.2           -28             109
+           3.8           -34              15
+           5.6             8              10
+           5.3           -23              16
+           5.7           -29              18
+           6.2           -19              11
+           5.3           -22              NA
+
+Rank correlation across the 22 districts, 2022-25 (descriptive only):
+  net arrivals from Munich vs permits, per 1,000: -0.37 
+  net arrivals from Munich vs commuters into Munich, per 1,000: 0.70 
+
+=== Movers from Munich as households, compared with dwellings permitted, yearly 2022-25 ===
+Assumed household size 2.0 to 2.5 persons; census values also shown
+   ags                   label in_region14 net_2022_25 permits_2022_25
+ 09179        Fürstenfeldbruck        TRUE        1720             636
+ 09180  Garmisch-Partenkirchen       FALSE         424             257
+ 09184     München (Landkreis)        TRUE        2218            1635
+ 09188               Starnberg        TRUE         788             586
+ 09175               Ebersberg        TRUE         718             540
+ 09183          Mühldorf a.Inn       FALSE         623             586
+ 09186    Pfaffenhofen a.d.Ilm       FALSE         721             828
+ 09174                  Dachau        TRUE         585             701
+ 09161      Ingolstadt (Stadt)       FALSE         424             655
+ 09181       Landsberg am Lech        TRUE         385             634
+ 09173 Bad Tölz-Wolfratshausen       FALSE         252             552
+ 09182                Miesbach       FALSE         150             422
+ 09190       Weilheim-Schongau       FALSE         266             883
+ 09178                Freising        TRUE         233             783
+ 09163       Rosenheim (Stadt)       FALSE          86             291
+ 09177                  Erding        TRUE         264             908
+ 09187               Rosenheim       FALSE         362            1525
+ 09171               Altötting       FALSE          70             428
+ 09189              Traunstein       FALSE          82             935
+ 09172    Berchtesgadener Land       FALSE          50             584
+ 09185  Neuburg-Schrobenhausen       FALSE          42             566
+ 09176               Eichstätt       FALSE         -63             846
+ households_low_size households_high_size share_of_permits_min
+                 688                  860                  108
+                 169                  212                   66
+                 887                 1109                   54
+                 315                  394                   54
+                 287                  359                   53
+                 249                  312                   43
+                 288                  361                   35
+                 234                  293                   33
+                 169                  212                   26
+                 154                  192                   24
+                 101                  126                   18
+                  60                   75                   14
+                 107                  133                   12
+                  93                  116                   12
+                  34                   43                   12
+                 106                  132                   12
+                 145                  181                    9
+                  28                   35                    6
+                  33                   41                    4
+                  20                   25                    3
+                  17                   21                    3
+                 -25                  -32                   -3
+ share_of_permits_max persons_per_household households_census
+                  135                     2               782
+                   82                     2               212
+                   68                     2              1008
+                   67                     2               358
+                   66                     2               312
+                   53                     2               271
+                   44                     2               314
+                   42                     2               266
+                   32                     2               212
+                   30                     2               175
+                   23                     2               114
+                   18                     2                72
+                   15                     2               121
+                   15                     2               106
+                   15                     2                43
+                   15                     2               115
+                   12                     2               165
+                    8                     2                32
+                    4                     2                39
+                    4                     2                24
+                    4                     2                18
+                   -4                     2               -26
+ share_of_permits_census completions_2022_25 share_of_completions_min
+                     123                 660                      104
+                      82                 270                       63
+                      62                1478                       60
+                      61                 454                       69
+                      58                 428                       67
+                      46                 638                       39
+                      38                 875                       33
+                      38                 530                       44
+                      32                 685                       25
+                      28                 701                       22
+                      21                 645                       16
+                      17                 442                       14
+                      14                 727                       15
+                      14                 745                       13
+                      15                 182                       19
+                      13                 701                       15
+                      11                1442                       10
+                       7                 504                        6
+                       4                 836                        4
+                       4                 412                        5
+                       3                 522                        3
+                      -3                 724                       -3
+ share_of_completions_max share_of_completions_census
+                      130                         118
+                       78                          78
+                       75                          68
+                       87                          79
+                       84                          73
+                       49                          42
+                       41                          36
+                       55                          50
+                       31                          31
+                       27                          25
+                       20                          18
+                       17                          16
+                       18                          17
+                       16                          14
+                       24                          24
+                       19                          16
+                       13                          11
+                        7                           6
+                        5                           5
+                        6                           6
+                        4                           3
+                       -4                          -4
+Region 14 Landkreise: 6,910 net movers from Munich per year; 6,423 dwellings permitted per year; Munich movers alone would need 43-54% of them
+
+=== The other half: where Munich's own new residents come from (net, per year) ===
+ year total germany bavaria abroad unknown
+ 2020 -3462  -10047  -12021  13337   -6752
+ 2021 -5504  -10548  -13400  21735  -16691
+ 2022 21760  -11539  -14929  46028  -12729
+ 2023 -3007   -9584  -14114  26968  -20391
+ 2024 11412   -2240   -7810  20035   -6383
+ 2025  4825    -761   -6481  12546   -6960
+Reading: Munich loses residents to the rest of Germany (mostly Bavaria, mostly the Umland) and to 'unknown'
+ (probably mostly removals from the register; not confirmed by the source), and gains them from abroad. Arrivals from abroad keep demand in the city high
+ while the movers to the Umland add demand there.
+
+=== Munich <-> Region 14 Landkreise and rest of Oberbayern, by year ===
+ year                 area moved_from_munich moved_to_munich net_for_area
+ 2020 Region 14 Landkreise             26054           18714         7340
+ 2020   Rest of Oberbayern              9420            5658         3762
+ 2021 Region 14 Landkreise             26030           19114         6916
+ 2021   Rest of Oberbayern             10529            6113         4416
+ 2022 Region 14 Landkreise             27294           19078         8216
+ 2022   Rest of Oberbayern             11257            6342         4915
+ 2023 Region 14 Landkreise             27320           18939         8381
+ 2023   Rest of Oberbayern             11608            6419         5189
+ 2024 Region 14 Landkreise             24214           18367         5847
+ 2024   Rest of Oberbayern              8654            6346         2308
+ 2025 Region 14 Landkreise             23381           18184         5197
+ 2025   Rest of Oberbayern              7908            6365         1543
+ 2020       City of Munich                NA              NA           NA
+ 2021       City of Munich                NA              NA           NA
+ 2022       City of Munich                NA              NA           NA
+ 2023       City of Munich                NA              NA           NA
+ 2024       City of Munich                NA              NA           NA
+ 2025       City of Munich                NA              NA           NA
+ permits
+    8546
+   12030
+    7536
+   12732
+    7344
+   11848
+    6249
+    9107
+    6136
+    8116
+    5963
+    8364
+   11530
+    8655
+    8098
+    9093
+    8329
+    6143
+
+=== City of Munich, all moves by origin/destination (incl. 'unknown') ===
+ year component moved_in moved_out net_for_munich
+ 2020     total    90459     93921          -3462
+ 2020   germany       NA        NA         -10047
+ 2020   bavaria    34348     46369         -12021
+ 2020    abroad       NA        NA          13337
+ 2020   unknown       NA        NA          -6752
+ 2021     total   104163    109667          -5504
+ 2021   germany    58097     68645         -10548
+ 2021   bavaria    35545     48945         -13400
+ 2021    abroad    43252     21517          21735
+ 2021   unknown     2814     19505         -16691
+ 2022     total   133060    111300          21760
+ 2022   germany    58625     70164         -11539
+ 2022   bavaria    35725     50654         -14929
+ 2022    abroad    71302     25274          46028
+ 2022   unknown     3133     15862         -12729
+ 2023     total   114343    117350          -3007
+ 2023   germany       NA        NA          -9584
+ 2023   bavaria    35702     49816         -14114
+ 2023    abroad       NA        NA          26968
+ 2023   unknown       NA        NA         -20391
+ 2024     total   105183     93771          11412
+ 2024   germany    56658     58898          -2240
+ 2024   bavaria    34901     42711          -7810
+ 2024    abroad    45354     25319          20035
+ 2024   unknown     3171      9554          -6383
+ 2025     total    99963     95138           4825
+ 2025   germany    56751     57512           -761
+ 2025   bavaria    34625     41106          -6481
+ 2025    abroad    40592     28046          12546
+ 2025   unknown     2620      9580          -6960
+
+=== Mortgage rates, fixed over 10 years, yearly average (%) ===
+ year mortgage_rate_10y_plus months
+ 2020                   1.22     12
+ 2021                   1.26     12
+ 2022                   2.65     12
+ 2023                   3.80     12
+ 2024                   3.56     12
+ 2025                   3.65     12
+ 2026                   3.96     10
+Saved output/figure_map_animated.mp4 and .gif
+
+Saved output/figure_map.png, output/district_table.csv, output/district_by_year.csv, output/flows_by_year.csv

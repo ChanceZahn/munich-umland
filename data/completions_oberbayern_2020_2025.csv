@@ -1,0 +1,139 @@
+ags,district,type,year,dwellings_completed
+09161,Ingolstadt,Kreisfreie Stadt,2020,1127
+09161,Ingolstadt,Kreisfreie Stadt,2021,814
+09161,Ingolstadt,Kreisfreie Stadt,2022,931
+09161,Ingolstadt,Kreisfreie Stadt,2023,709
+09161,Ingolstadt,Kreisfreie Stadt,2024,763
+09161,Ingolstadt,Kreisfreie Stadt,2025,337
+09162,München,Kreisfreie Stadt,2020,8304
+09162,München,Kreisfreie Stadt,2021,7509
+09162,München,Kreisfreie Stadt,2022,7528
+09162,München,Kreisfreie Stadt,2023,9857
+09162,München,Kreisfreie Stadt,2024,6503
+09162,München,Kreisfreie Stadt,2025,4324
+09163,Rosenheim,Kreisfreie Stadt,2020,347
+09163,Rosenheim,Kreisfreie Stadt,2021,180
+09163,Rosenheim,Kreisfreie Stadt,2022,130
+09163,Rosenheim,Kreisfreie Stadt,2023,148
+09163,Rosenheim,Kreisfreie Stadt,2024,332
+09163,Rosenheim,Kreisfreie Stadt,2025,119
+09171,Altötting,Landkreis,2020,690
+09171,Altötting,Landkreis,2021,672
+09171,Altötting,Landkreis,2022,708
+09171,Altötting,Landkreis,2023,519
+09171,Altötting,Landkreis,2024,488
+09171,Altötting,Landkreis,2025,303
+09172,Berchtesgadener Land,Landkreis,2020,357
+09172,Berchtesgadener Land,Landkreis,2021,435
+09172,Berchtesgadener Land,Landkreis,2022,545
+09172,Berchtesgadener Land,Landkreis,2023,274
+09172,Berchtesgadener Land,Landkreis,2024,380
+09172,Berchtesgadener Land,Landkreis,2025,449
+09173,Bad Tölz-Wolfratshausen,Landkreis,2020,600
+09173,Bad Tölz-Wolfratshausen,Landkreis,2021,499
+09173,Bad Tölz-Wolfratshausen,Landkreis,2022,564
+09173,Bad Tölz-Wolfratshausen,Landkreis,2023,775
+09173,Bad Tölz-Wolfratshausen,Landkreis,2024,451
+09173,Bad Tölz-Wolfratshausen,Landkreis,2025,789
+09174,Dachau,Landkreis,2020,850
+09174,Dachau,Landkreis,2021,637
+09174,Dachau,Landkreis,2022,590
+09174,Dachau,Landkreis,2023,564
+09174,Dachau,Landkreis,2024,493
+09174,Dachau,Landkreis,2025,475
+09175,Ebersberg,Landkreis,2020,584
+09175,Ebersberg,Landkreis,2021,748
+09175,Ebersberg,Landkreis,2022,479
+09175,Ebersberg,Landkreis,2023,479
+09175,Ebersberg,Landkreis,2024,227
+09175,Ebersberg,Landkreis,2025,525
+09176,Eichstätt,Landkreis,2020,857
+09176,Eichstätt,Landkreis,2021,725
+09176,Eichstätt,Landkreis,2022,737
+09176,Eichstätt,Landkreis,2023,836
+09176,Eichstätt,Landkreis,2024,817
+09176,Eichstätt,Landkreis,2025,507
+09177,Erding,Landkreis,2020,687
+09177,Erding,Landkreis,2021,945
+09177,Erding,Landkreis,2022,717
+09177,Erding,Landkreis,2023,809
+09177,Erding,Landkreis,2024,602
+09177,Erding,Landkreis,2025,676
+09178,Freising,Landkreis,2020,890
+09178,Freising,Landkreis,2021,1211
+09178,Freising,Landkreis,2022,915
+09178,Freising,Landkreis,2023,848
+09178,Freising,Landkreis,2024,742
+09178,Freising,Landkreis,2025,475
+09179,Fürstenfeldbruck,Landkreis,2020,871
+09179,Fürstenfeldbruck,Landkreis,2021,746
+09179,Fürstenfeldbruck,Landkreis,2022,945
+09179,Fürstenfeldbruck,Landkreis,2023,841
+09179,Fürstenfeldbruck,Landkreis,2024,587
+09179,Fürstenfeldbruck,Landkreis,2025,269
+09180,Garmisch-Partenkirchen,Landkreis,2020,153
+09180,Garmisch-Partenkirchen,Landkreis,2021,224
+09180,Garmisch-Partenkirchen,Landkreis,2022,255
+09180,Garmisch-Partenkirchen,Landkreis,2023,426
+09180,Garmisch-Partenkirchen,Landkreis,2024,130
+09180,Garmisch-Partenkirchen,Landkreis,2025,269
+09181,Landsberg am Lech,Landkreis,2020,672
+09181,Landsberg am Lech,Landkreis,2021,675
+09181,Landsberg am Lech,Landkreis,2022,638
+09181,Landsberg am Lech,Landkreis,2023,601
+09181,Landsberg am Lech,Landkreis,2024,903
+09181,Landsberg am Lech,Landkreis,2025,662
+09182,Miesbach,Landkreis,2020,434
+09182,Miesbach,Landkreis,2021,447
+09182,Miesbach,Landkreis,2022,474
+09182,Miesbach,Landkreis,2023,332
+09182,Miesbach,Landkreis,2024,405
+09182,Miesbach,Landkreis,2025,556
+09183,Mühldorf a.Inn,Landkreis,2020,996
+09183,Mühldorf a.Inn,Landkreis,2021,704
+09183,Mühldorf a.Inn,Landkreis,2022,750
+09183,Mühldorf a.Inn,Landkreis,2023,841
+09183,Mühldorf a.Inn,Landkreis,2024,543
+09183,Mühldorf a.Inn,Landkreis,2025,419
+09184,München,Landkreis,2020,1525
+09184,München,Landkreis,2021,1590
+09184,München,Landkreis,2022,1855
+09184,München,Landkreis,2023,1902
+09184,München,Landkreis,2024,1521
+09184,München,Landkreis,2025,634
+09185,Neuburg-Schrobenhausen,Landkreis,2020,612
+09185,Neuburg-Schrobenhausen,Landkreis,2021,665
+09185,Neuburg-Schrobenhausen,Landkreis,2022,546
+09185,Neuburg-Schrobenhausen,Landkreis,2023,654
+09185,Neuburg-Schrobenhausen,Landkreis,2024,467
+09185,Neuburg-Schrobenhausen,Landkreis,2025,422
+09186,Pfaffenhofen a.d.Ilm,Landkreis,2020,1153
+09186,Pfaffenhofen a.d.Ilm,Landkreis,2021,713
+09186,Pfaffenhofen a.d.Ilm,Landkreis,2022,917
+09186,Pfaffenhofen a.d.Ilm,Landkreis,2023,965
+09186,Pfaffenhofen a.d.Ilm,Landkreis,2024,871
+09186,Pfaffenhofen a.d.Ilm,Landkreis,2025,746
+09187,Rosenheim,Landkreis,2020,716
+09187,Rosenheim,Landkreis,2021,1939
+09187,Rosenheim,Landkreis,2022,1569
+09187,Rosenheim,Landkreis,2023,1872
+09187,Rosenheim,Landkreis,2024,1409
+09187,Rosenheim,Landkreis,2025,919
+09188,Starnberg,Landkreis,2020,584
+09188,Starnberg,Landkreis,2021,619
+09188,Starnberg,Landkreis,2022,602
+09188,Starnberg,Landkreis,2023,632
+09188,Starnberg,Landkreis,2024,338
+09188,Starnberg,Landkreis,2025,244
+09189,Traunstein,Landkreis,2020,966
+09189,Traunstein,Landkreis,2021,1240
+09189,Traunstein,Landkreis,2022,747
+09189,Traunstein,Landkreis,2023,665
+09189,Traunstein,Landkreis,2024,1153
+09189,Traunstein,Landkreis,2025,778
+09190,Weilheim-Schongau,Landkreis,2020,834
+09190,Weilheim-Schongau,Landkreis,2021,681
+09190,Weilheim-Schongau,Landkreis,2022,729
+09190,Weilheim-Schongau,Landkreis,2023,772
+09190,Weilheim-Schongau,Landkreis,2024,729
+09190,Weilheim-Schongau,Landkreis,2025,678
