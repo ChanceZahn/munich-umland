@@ -74,7 +74,7 @@ Where do people leaving Munich go, is anyone building there, and do they still w
 | (optional) district migration totals | Moves into and out of each district from all origins, 2020 to 2025 | Bayerisches Landesamt für Statistik (GENESIS-Online Bayern, statistics 12711) or Regionalstatistik | https://www.statistikdaten.bayern.de |
 
 ## Licence
-Boundaries: © BKG (2026) dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0. Statistical tables: official statistics, reproduced with source as permitted by the publishers.
+Code (analysis.R): MIT licence, see LICENSE. Boundaries: © BKG (2026) dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0. Statistical tables: official statistics, reproduced with source as permitted by the publishers.
 
 ## Method
 Run `Rscript analysis.R` from the repository root (packages: sf, dplyr, tidyr, readr, ggplot2, patchwork, scales; av for the animation). The script stops with an error if any of the checks in step 1 fails. The source PDFs are not included in the repository; their addresses are in the Data table.
