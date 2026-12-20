@@ -27,14 +27,14 @@ What this does not show: Munich's movers are only one source of demand (people a
 Where do people leaving Munich go, is anyone building there, and do they still work in Munich?
 
 ## Scope
-- Area: all districts of Oberbayern. The city of Munich appears for comparison: blank "origin" on the migration map, shaded on the permits map.
+- Area: all districts of Oberbayern. The city of Munich is shown in grey on both maps, for orientation; its own figures are in the tables.
 - Years: 2020 to 2025 (main period 2022 to 2025, after the 2022 rate turn; 2020 to 2021 as the low-rate baseline, with a COVID caveat).
 - Figure: two maps side by side. Left: net moves from Munich per 1,000 residents per year. Right: dwellings approved for construction (building permits) per 1,000 residents per year.
 
 ## Definitions
 - Permits: approved dwellings, all construction measures (new buildings plus measures on existing buildings), in residential and non-residential buildings. Same definition as the earlier post on Bavarian permits. Measures on existing buildings can be negative (conversions that reduce dwellings).
 - Migration: moves with main residence (Hauptwohnsitz) between the city of Munich and each district, as recorded by the city's registration office. Net gain for a district = moves from Munich to the district minus moves from the district to Munich.
-- "Unknown" destinations: moves whose origin or destination the register does not know (often removals from the register). They do not appear in the district tables, so they cannot distort district flows, but they are large in the city totals and are reported separately (table jt..147).
+- "Unknown" destinations: moves whose origin or destination the register does not know (probably mostly removals from the register, but the source does not say). They do not appear in the district tables, so they cannot distort district flows, but they are large in the city totals and are reported separately (table jt..147).
 - Commuters: employees subject to social insurance living in the district and working in Munich, 30 June, rounded to tens.
 
 ## Data
@@ -82,7 +82,7 @@ Run `Rscript analysis.R` from the repository root (packages: sf, dplyr, tidyr, r
 2. Gross and net flows: for each district, yearly averages of moves from Munich to the district, moves from the district to Munich, and the net, for 2020 to 2021 and 2022 to 2025; also per 1,000 residents (official population, 31.12.2025).
 3. Permits: yearly average of approved dwellings (all construction measures) per 1,000 residents in both periods, and the percentage change between them.
 4. Commuters: in-commuters to Munich per 1,000 residents, 30.06.2025.
-5. Movers versus permits: net movers from Munich are converted into households using each district's average household size from the Zensus 2022 (2.0 and 2.5 persons are also reported as a range). The census average describes all households already living in a district; households leaving Munich for the Umland are likely to include more families, so the census-based share is probably on the high side of the true dwelling need per mover (larger households need fewer dwellings per person) and compared with dwellings permitted per year, 2022 to 2025 (`output/movers_vs_permits.csv`). The same comparison is made against completed dwellings. Munich's movers are only one source of demand on each district, so this share is a lower bound on the pressure, not a full demand estimate.
+5. Movers versus permits: net movers from Munich are converted into households using each district's average household size from the Zensus 2022 (2.0 and 2.5 persons are also reported as a range). The census average describes all households already living in a district; households leaving Munich for the Umland are likely to include more families, so the census-based share is probably on the high side (larger households need fewer dwellings per person). The resulting households are compared with dwellings permitted per year, 2022 to 2025 (`output/movers_vs_permits.csv`). The same comparison is made against completed dwellings. Munich's movers are only one source of demand on each district, so this share is a lower bound on the pressure, not a full demand estimate.
 6. Where Munich's own residents come from: net migration of the city by rest of Germany, Bavaria, abroad and "unknown", 2020 to 2025.
 7. Descriptive rank correlations across the 22 districts (no causal claim).
 8. Outputs: `output/district_table.csv`, `output/flows_by_year.csv` (Munich to and from the Region 14 Landkreise and the rest of Oberbayern, with permits), `output/mortgage_rates_by_year.csv`, `output/figure_map.png` (2022 to 2025 average), `output/figure_map_animated.mp4` and `.gif` (one frame per year, 2020 to 2025, fixed colour scale; needs the R package av), `output/district_by_year.csv`, `output/console_log.txt`. Per-1,000 rates for every year use the 31.12.2025 population.
